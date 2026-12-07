@@ -1,2 +1,25 @@
 # chloewallpapers
-a wallpaper hub :D  wallpapers contributions on the branch wallpapers (pretty obvious)
+
+a wallpaper hub :D
+
+wallpaper contributions go on the `wallpapers` branch (pretty obvious).
+
+## guidelines
+
+just keep things nice and safe for everyone.
+
+- no r34, porn, or other sexually explicit content.
+- no gore, extreme violence, or shock content.
+- no hateful, discriminatory, or harassing content.
+- don't submit content that you don't have the right to share.
+- credit the original artist/source whenever possible.
+
+artistic or non-sexual nudity isn't automatically pornographic, but anything made to be sexually explicit is not allowed.
+
+## contributing
+
+1. switch to the `wallpapers` branch.
+2. add your wallpapers.
+3. open a pull request targeting `wallpapers`.
+
+please keep the files organized and use clear filenames. if something doesn't fit the guidelines, it won't be added.
