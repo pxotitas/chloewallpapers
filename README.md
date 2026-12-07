@@ -1,6 +1,6 @@
 # chloe wallpapers :p
 
-a little corner for wallpapers.
+a hub for wallpapers.
 
 ## guidelines
 
@@ -22,5 +22,3 @@ just keep things nice and safe for everyone.
 3. open a pull request targeting `wallpapers`.
 
 please keep the files organized and use clear filenames. if something doesn't fit the guidelines, it won't be added.
-
-thanks for sharing your wallpapers! <3
