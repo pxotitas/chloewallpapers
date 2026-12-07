@@ -1,4 +1,6 @@
-# chloe wallpapers :p 
+# chloe wallpapers :p
+
+a little corner for wallpapers.
 
 ## guidelines
 
@@ -7,11 +9,11 @@ just keep things nice and safe for everyone.
 - no r34, porn, or other sexually explicit content.
 - no gore, extreme violence, or shock content.
 - no hateful, discriminatory, or harassing content.
-- don't contribute with AI wallpapers
+- no AI-generated wallpapers, please.
 - don't submit content that you don't have the right to share.
 - credit the original artist/source whenever possible.
 
-**disclaimer**: artistic or non-sexual nudity isn't automatically pornographic, but anything made to be sexually explicit is not allowed.
+**a small note:** artistic or non-sexual nudity isn't automatically pornographic, but anything made to be sexually explicit is not allowed.
 
 ## contributing
 
@@ -20,3 +22,5 @@ just keep things nice and safe for everyone.
 3. open a pull request targeting `wallpapers`.
 
 please keep the files organized and use clear filenames. if something doesn't fit the guidelines, it won't be added.
+
+thanks for sharing your wallpapers! <3
