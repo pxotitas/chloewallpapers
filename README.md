@@ -1,6 +1,4 @@
-# chloewallpapers
-
-a wallpaper hub :D
+### a curated wallpaper hub
 
 ## guidelines
 
