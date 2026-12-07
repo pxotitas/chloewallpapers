@@ -1,4 +1,4 @@
-### a curated wallpaper hub
+# chloe wallpapers :p 
 
 ## guidelines
 
