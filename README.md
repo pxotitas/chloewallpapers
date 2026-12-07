@@ -7,6 +7,7 @@ just keep things nice and safe for everyone.
 - no r34, porn, or other sexually explicit content.
 - no gore, extreme violence, or shock content.
 - no hateful, discriminatory, or harassing content.
+- don't contribute with AI wallpapers
 - don't submit content that you don't have the right to share.
 - credit the original artist/source whenever possible.
 
