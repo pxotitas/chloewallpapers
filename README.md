@@ -15,6 +15,15 @@ just keep things nice and safe for everyone.
 
 **a small note:** artistic or non-sexual nudity isn't automatically pornographic, but anything made to be sexually explicit is not allowed.
 
+## site code guidelines
+
+- follow the project's existing structure and patterns; keep changes focused and easy to maintain.
+- avoid unnecessary dependencies, abstractions, and unused code.
+- keep the site usable across screen sizes and accessible to everyone.
+- run relevant checks when changing code, and be clear about what was or wasn't checked.
+- AI code is allowed, but it needs human review and testing
+
+
 ## contributing
 
 1. switch to the `wallpapers` branch.
