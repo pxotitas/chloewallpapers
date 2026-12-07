@@ -2,8 +2,6 @@
 
 a wallpaper hub :D
 
-wallpaper contributions go on the `wallpapers` branch (pretty obvious).
-
 ## guidelines
 
 just keep things nice and safe for everyone.
