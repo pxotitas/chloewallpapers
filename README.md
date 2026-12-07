@@ -11,7 +11,7 @@ just keep things nice and safe for everyone.
 - don't submit content that you don't have the right to share.
 - credit the original artist/source whenever possible.
 
-artistic or non-sexual nudity isn't automatically pornographic, but anything made to be sexually explicit is not allowed.
+**disclaimer**: artistic or non-sexual nudity isn't automatically pornographic, but anything made to be sexually explicit is not allowed.
 
 ## contributing
 
